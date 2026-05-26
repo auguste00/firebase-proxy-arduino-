@@ -1,0 +1,20 @@
+{
+  "name": "firebase-proxy-arduino",
+  "version": "1.0.0",
+  "description": "Proxy HTTP pour Arduino SIM800L vers Firebase HTTPS",
+  "main": "server.js",
+  "scripts": {
+     "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
